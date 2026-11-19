@@ -44,8 +44,6 @@ router.post("/",authenticateToken,upload.array('files',9),async(req,res)=>{
         let userMessage=req.body.message||"";
         const currentUserId=req.user?.id;
         const files=req.files as Express.Multer.File[];
-        console.log(req.files);
-        console.log(req.body);
         if(!currentUserId){
             return res.status(401).json({ status: "error", message: "拒绝访问！" });
         }
