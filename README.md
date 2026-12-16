@@ -1,1 +1,1 @@
-![演示截图](./1.jpg)
+![演示截图](https://cdn.jsdelivr.net/gh/GANGMEMBERZIZI/zizi-blog-images@main/img/image-20261217020010421.png)

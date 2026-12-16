@@ -397,7 +397,7 @@ class maintopic extends HTMLElement{
                         <p class="desc2">C语言子集提供自编译器</p>
                         <div class="data2">
                         <span>🕒 Updated on Jul 13, 2025</span>
-                        <span>☆ 1</span>
+                        <span>☆ 2</span>
                         <span>💬 1</span>
                     </div>
                     </div>
